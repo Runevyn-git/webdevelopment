@@ -1,0 +1,46 @@
+body {
+    font-family: Verdana, sans-serif;
+}
+
+header {
+    background-color: seagreen;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: forestgreen;
+    border-bottom: 2px solid forestgreen;
+    padding-bottom: 5px;
+}
+
+h3 {
+    color: darkorange;
+}
+
+img {
+    width: 200px;
+    border: 2px solid gray;
+}
+
+a {
+    color: royalblue;
+}
+
+a:hover {
+    color: red;
+}
+
+.onbekend {
+    background-color: red !important;
+    color: white;
+}
+
+footer {
+    background-color: dimgray;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
