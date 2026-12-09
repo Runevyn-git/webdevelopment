@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+
+    <style>
+        .box1{background:green;}
+        .box2{background:blue;}
+        .box3{background:red;}
+        .box4{background:magenta;}
+        .box5{background:yellow;}
+        .box6{background:pink;}
+
+        .container{
+            display:flex;
+            border: 3px solid black;
+        }
+
+        .boxA{
+            font-size: 4em;
+            padding: 15px;
+            flex: 1 1 auto; /* default (0 betekent false en is de grens) en 1 --> mag hij krimpen, auto is de basis grote */
+            width: 120px;/*zal max 200px breed zijn, als er min*/
+        }
+        .boxB{
+            font-size: 4em;
+            padding: 15px;
+            flex: 5 1 auto; /* default (0 betekent false en is de grens) en 1 --> mag hij krimpen, auto is de basis grote */
+            width: 200px;/*zal max 200px breed zijn, als er min*/
+        }
+    </style>
+</head>
+<body>
+
+    <div class = "container">
+        <div class = "boxA box1">One</div>
+        <div class = "boxB box2">two</div>
+        <div class = "boxA box3">three</div>
+        <div class = "boxA box4">four</div>
+        <div class = "boxA box5">five</div>
+        <div class = "boxA box6">six</div>
+    </div>
+
+
+
+</body>
+</html>
